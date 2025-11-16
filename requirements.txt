@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-jose[cryptography]
+pydantic
+python-dotenv
+openai-whisper
+tiktoken
+soundfile
